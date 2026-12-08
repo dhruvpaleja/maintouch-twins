@@ -1,0 +1,20 @@
+{
+  "name": "maintouch-twins",
+  "version": "1.0.0",
+  "description": "Markdown twins + template-overlap audit, as a Hono middleware",
+  "main": "src/twin.ts",
+  "scripts": {
+    "audit": "node src/audit.ts https://maintouch.com/sitemap.xml",
+    "serve": "node src/serve.ts https://maintouch.com",
+    "test": "node --test test/twin.test.ts"
+  },
+  "author": "Dhruv Paleja",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "hono": "^5.0.0",
+    "linkedom": "^0.18.15",
+    "turndown": "^7.2.5"
+  }
+}

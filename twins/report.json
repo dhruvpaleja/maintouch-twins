@@ -1,0 +1,1070 @@
+{
+  "sitemap": "https://maintouch.com/sitemap.xml",
+  "checked": "2026-12-08T03:49:46.328Z",
+  "urls": 368,
+  "hygiene": {
+    "invalid": [
+      "https://maintouch.com/resources/Introducing Content Automation"
+    ],
+    "lastmod": [
+      [
+        "2026-12-08",
+        226
+      ],
+      [
+        "2026-12-01",
+        96
+      ],
+      [
+        "2026-08-06",
+        17
+      ],
+      [
+        "2026-08-07",
+        4
+      ],
+      [
+        "2026-11-25",
+        3
+      ],
+      [
+        "2026-09-09",
+        3
+      ],
+      [
+        "2026-09-28",
+        3
+      ],
+      [
+        "2026-11-05",
+        2
+      ],
+      [
+        "2026-10-04",
+        1
+      ],
+      [
+        "2026-11-30",
+        1
+      ],
+      [
+        "2026-11-24",
+        1
+      ],
+      [
+        "2026-08-18",
+        1
+      ],
+      [
+        "2026-07-30",
+        1
+      ],
+      [
+        "2026-08-19",
+        1
+      ],
+      [
+        "2026-07-31",
+        1
+      ],
+      [
+        "2026-08-14",
+        1
+      ],
+      [
+        "2026-10-16",
+        1
+      ],
+      [
+        "2026-10-30",
+        1
+      ],
+      [
+        "2026-10-02",
+        1
+      ],
+      [
+        "2026-08-10",
+        1
+      ],
+      [
+        "2026-07-24",
+        1
+      ],
+      [
+        "2026-10-09",
+        1
+      ]
+    ]
+  },
+  "overlap": {
+    "section": "/integrations/",
+    "pages": 185,
+    "under40": 117,
+    "rows": [
+      {
+        "url": "https://maintouch.com/integrations/trustpilot",
+        "words": 182,
+        "uniquePct": 25
+      },
+      {
+        "url": "https://maintouch.com/integrations/storyblok",
+        "words": 172,
+        "uniquePct": 26
+      },
+      {
+        "url": "https://maintouch.com/integrations/reddit",
+        "words": 179,
+        "uniquePct": 26
+      },
+      {
+        "url": "https://maintouch.com/integrations/buffer",
+        "words": 178,
+        "uniquePct": 26
+      },
+      {
+        "url": "https://maintouch.com/integrations/hootsuite",
+        "words": 178,
+        "uniquePct": 26
+      },
+      {
+        "url": "https://maintouch.com/integrations/later",
+        "words": 178,
+        "uniquePct": 26
+      },
+      {
+        "url": "https://maintouch.com/integrations/threads",
+        "words": 175,
+        "uniquePct": 26
+      },
+      {
+        "url": "https://maintouch.com/integrations/capterra",
+        "words": 182,
+        "uniquePct": 26
+      },
+      {
+        "url": "https://maintouch.com/integrations/payload-cms",
+        "words": 182,
+        "uniquePct": 27
+      },
+      {
+        "url": "https://maintouch.com/integrations/instagram",
+        "words": 180,
+        "uniquePct": 27
+      },
+      {
+        "url": "https://maintouch.com/integrations/bluesky",
+        "words": 175,
+        "uniquePct": 27
+      },
+      {
+        "url": "https://maintouch.com/integrations/quora",
+        "words": 179,
+        "uniquePct": 27
+      },
+      {
+        "url": "https://maintouch.com/integrations/birdeye",
+        "words": 182,
+        "uniquePct": 27
+      },
+      {
+        "url": "https://maintouch.com/integrations/zendesk",
+        "words": 179,
+        "uniquePct": 27
+      },
+      {
+        "url": "https://maintouch.com/integrations/freshdesk",
+        "words": 179,
+        "uniquePct": 27
+      },
+      {
+        "url": "https://maintouch.com/integrations/zoho",
+        "words": 189,
+        "uniquePct": 27
+      },
+      {
+        "url": "https://maintouch.com/integrations/hotjar",
+        "words": 169,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/tiktok-ads",
+        "words": 179,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/adobe-commerce",
+        "words": 186,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/woocommerce",
+        "words": 173,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/hashnode",
+        "words": 175,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/facebook",
+        "words": 180,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/tiktok",
+        "words": 178,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/pinterest",
+        "words": 179,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/yelp",
+        "words": 182,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/yext",
+        "words": 182,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/brightlocal",
+        "words": 182,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/bing-places",
+        "words": 193,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/plain",
+        "words": 180,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/close",
+        "words": 189,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/highlevel",
+        "words": 190,
+        "uniquePct": 28
+      },
+      {
+        "url": "https://maintouch.com/integrations/wix",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/shopify",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/squarespace",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/hubspot-cms",
+        "words": 183,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/bigcommerce",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/drupal",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/contentstack",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/prismic",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/sitecore",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/kentico",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/umbraco",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/brightspot",
+        "words": 171,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/medium",
+        "words": 173,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/x",
+        "words": 180,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/youtube",
+        "words": 181,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/kit",
+        "words": 166,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/iterable",
+        "words": 165,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/braze",
+        "words": 165,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/g2",
+        "words": 182,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/gorgias",
+        "words": 179,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/crisp",
+        "words": 179,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/reamaze",
+        "words": 178,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/gleap",
+        "words": 179,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/canny",
+        "words": 181,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/servicenow",
+        "words": 179,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/spoki",
+        "words": 179,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/repairshopr",
+        "words": 179,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/talkwalker",
+        "words": 163,
+        "uniquePct": 29
+      },
+      {
+        "url": "https://maintouch.com/integrations/microsoft-clarity",
+        "words": 178,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/reddit-ads",
+        "words": 179,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/pinterest-ads",
+        "words": 179,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/optimizely",
+        "words": 181,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/substack",
+        "words": 170,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/mailchimp",
+        "words": 166,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/klaviyo",
+        "words": 166,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/dialpad",
+        "words": 180,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/meltwater",
+        "words": 163,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/pipedrive",
+        "words": 190,
+        "uniquePct": 30
+      },
+      {
+        "url": "https://maintouch.com/integrations/serpstat",
+        "words": 187,
+        "uniquePct": 31
+      },
+      {
+        "url": "https://maintouch.com/integrations/linkedin-ads",
+        "words": 179,
+        "uniquePct": 31
+      },
+      {
+        "url": "https://maintouch.com/integrations/microsoft-ads",
+        "words": 179,
+        "uniquePct": 31
+      },
+      {
+        "url": "https://maintouch.com/integrations/contentful",
+        "words": 176,
+        "uniquePct": 31
+      },
+      {
+        "url": "https://maintouch.com/integrations/brevo",
+        "words": 167,
+        "uniquePct": 31
+      },
+      {
+        "url": "https://maintouch.com/integrations/typeform",
+        "words": 163,
+        "uniquePct": 31
+      },
+      {
+        "url": "https://maintouch.com/integrations/zoho-desk",
+        "words": 190,
+        "uniquePct": 31
+      },
+      {
+        "url": "https://maintouch.com/integrations/brandwatch",
+        "words": 163,
+        "uniquePct": 31
+      },
+      {
+        "url": "https://maintouch.com/integrations/brand24",
+        "words": 163,
+        "uniquePct": 31
+      },
+      {
+        "url": "https://maintouch.com/integrations/semrush",
+        "words": 188,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/ahrefs",
+        "words": 187,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/brightedge",
+        "words": 187,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/seoclarity",
+        "words": 187,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/meta-ads",
+        "words": 179,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/adobe-experience-manager",
+        "words": 192,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/dev-to",
+        "words": 185,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/linkedin-articles",
+        "words": 180,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/activecampaign",
+        "words": 166,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/beehiiv",
+        "words": 168,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/mailerlite",
+        "words": 168,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/marketo",
+        "words": 166,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/google-business-profile",
+        "words": 197,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/apple-business-connect",
+        "words": 202,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/surveymonkey",
+        "words": 163,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/sprinklr",
+        "words": 163,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/mention",
+        "words": 162,
+        "uniquePct": 32
+      },
+      {
+        "url": "https://maintouch.com/integrations/amplitude",
+        "words": 165,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/moz",
+        "words": 188,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/spyfu",
+        "words": 188,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/similarweb",
+        "words": 188,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/majestic",
+        "words": 188,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/conductor",
+        "words": 187,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/botify",
+        "words": 188,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/webflow-mcp",
+        "words": 181,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/constant-contact",
+        "words": 174,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/help-scout",
+        "words": 188,
+        "uniquePct": 33
+      },
+      {
+        "url": "https://maintouch.com/integrations/mixpanel",
+        "words": 167,
+        "uniquePct": 34
+      },
+      {
+        "url": "https://maintouch.com/integrations/segment",
+        "words": 167,
+        "uniquePct": 34
+      },
+      {
+        "url": "https://maintouch.com/integrations/dataforseo",
+        "words": 189,
+        "uniquePct": 34
+      },
+      {
+        "url": "https://maintouch.com/integrations/monday",
+        "words": 155,
+        "uniquePct": 35
+      },
+      {
+        "url": "https://maintouch.com/integrations/asana",
+        "words": 153,
+        "uniquePct": 35
+      },
+      {
+        "url": "https://maintouch.com/integrations/se-ranking",
+        "words": 198,
+        "uniquePct": 36
+      },
+      {
+        "url": "https://maintouch.com/integrations/hubspot-marketing-email",
+        "words": 185,
+        "uniquePct": 36
+      },
+      {
+        "url": "https://maintouch.com/integrations/sprout-social",
+        "words": 173,
+        "uniquePct": 36
+      },
+      {
+        "url": "https://maintouch.com/integrations/miro",
+        "words": 156,
+        "uniquePct": 36
+      },
+      {
+        "url": "https://maintouch.com/integrations/google-bigquery",
+        "words": 179,
+        "uniquePct": 37
+      },
+      {
+        "url": "https://maintouch.com/integrations/looker-studio",
+        "words": 178,
+        "uniquePct": 38
+      },
+      {
+        "url": "https://maintouch.com/integrations/pardot",
+        "words": 186,
+        "uniquePct": 38
+      },
+      {
+        "url": "https://maintouch.com/integrations/bing-webmaster-tools",
+        "words": 190,
+        "uniquePct": 40
+      },
+      {
+        "url": "https://maintouch.com/integrations/google-merchant-center",
+        "words": 190,
+        "uniquePct": 40
+      },
+      {
+        "url": "https://maintouch.com/integrations/microsoft-teams",
+        "words": 170,
+        "uniquePct": 49
+      },
+      {
+        "url": "https://maintouch.com/integrations/attention",
+        "words": 321,
+        "uniquePct": 50
+      },
+      {
+        "url": "https://maintouch.com/integrations/attio-meeting-recorder",
+        "words": 344,
+        "uniquePct": 52
+      },
+      {
+        "url": "https://maintouch.com/integrations/readme",
+        "words": 384,
+        "uniquePct": 53
+      },
+      {
+        "url": "https://maintouch.com/integrations/tldv",
+        "words": 331,
+        "uniquePct": 54
+      },
+      {
+        "url": "https://maintouch.com/integrations/gitbook",
+        "words": 423,
+        "uniquePct": 55
+      },
+      {
+        "url": "https://maintouch.com/integrations/mintlify",
+        "words": 444,
+        "uniquePct": 58
+      },
+      {
+        "url": "https://maintouch.com/integrations/salesforce",
+        "words": 202,
+        "uniquePct": 58
+      },
+      {
+        "url": "https://maintouch.com/integrations/fathom",
+        "words": 371,
+        "uniquePct": 59
+      },
+      {
+        "url": "https://maintouch.com/integrations/fern",
+        "words": 427,
+        "uniquePct": 61
+      },
+      {
+        "url": "https://maintouch.com/integrations/grain",
+        "words": 316,
+        "uniquePct": 62
+      },
+      {
+        "url": "https://maintouch.com/integrations/read-ai",
+        "words": 344,
+        "uniquePct": 64
+      },
+      {
+        "url": "https://maintouch.com/integrations/customer-io",
+        "words": 341,
+        "uniquePct": 65
+      },
+      {
+        "url": "https://maintouch.com/integrations/granola",
+        "words": 355,
+        "uniquePct": 67
+      },
+      {
+        "url": "https://maintouch.com/integrations/box",
+        "words": 379,
+        "uniquePct": 69
+      },
+      {
+        "url": "https://maintouch.com/integrations/gong",
+        "words": 362,
+        "uniquePct": 69
+      },
+      {
+        "url": "https://maintouch.com/integrations/notion",
+        "words": 367,
+        "uniquePct": 70
+      },
+      {
+        "url": "https://maintouch.com/integrations/fireflies",
+        "words": 359,
+        "uniquePct": 71
+      },
+      {
+        "url": "https://maintouch.com/integrations/cloudfront",
+        "words": 465,
+        "uniquePct": 73
+      },
+      {
+        "url": "https://maintouch.com/integrations/dropbox",
+        "words": 349,
+        "uniquePct": 73
+      },
+      {
+        "url": "https://maintouch.com/integrations/google-meet",
+        "words": 390,
+        "uniquePct": 73
+      },
+      {
+        "url": "https://maintouch.com/integrations/azure-front-door",
+        "words": 472,
+        "uniquePct": 74
+      },
+      {
+        "url": "https://maintouch.com/integrations/intercom",
+        "words": 464,
+        "uniquePct": 74
+      },
+      {
+        "url": "https://maintouch.com/integrations/clay",
+        "words": 379,
+        "uniquePct": 74
+      },
+      {
+        "url": "https://maintouch.com/integrations/attio-mcp",
+        "words": 356,
+        "uniquePct": 76
+      },
+      {
+        "url": "https://maintouch.com/integrations/apollo",
+        "words": 452,
+        "uniquePct": 77
+      },
+      {
+        "url": "https://maintouch.com/integrations/linkedin",
+        "words": 386,
+        "uniquePct": 78
+      },
+      {
+        "url": "https://maintouch.com/integrations/airtable",
+        "words": 368,
+        "uniquePct": 78
+      },
+      {
+        "url": "https://maintouch.com/integrations/pylon",
+        "words": 340,
+        "uniquePct": 78
+      },
+      {
+        "url": "https://maintouch.com/integrations/hubspot",
+        "words": 388,
+        "uniquePct": 78
+      },
+      {
+        "url": "https://maintouch.com/integrations/hubspot-mcp",
+        "words": 373,
+        "uniquePct": 78
+      },
+      {
+        "url": "https://maintouch.com/integrations/google-docs",
+        "words": 421,
+        "uniquePct": 81
+      },
+      {
+        "url": "https://maintouch.com/integrations/google-sheets",
+        "words": 426,
+        "uniquePct": 81
+      },
+      {
+        "url": "https://maintouch.com/integrations/figma",
+        "words": 360,
+        "uniquePct": 81
+      },
+      {
+        "url": "https://maintouch.com/integrations/kinsta",
+        "words": 404,
+        "uniquePct": 82
+      },
+      {
+        "url": "https://maintouch.com/integrations/coda",
+        "words": 355,
+        "uniquePct": 82
+      },
+      {
+        "url": "https://maintouch.com/integrations/canva",
+        "words": 382,
+        "uniquePct": 82
+      },
+      {
+        "url": "https://maintouch.com/integrations/clickup",
+        "words": 378,
+        "uniquePct": 82
+      },
+      {
+        "url": "https://maintouch.com/integrations/attio",
+        "words": 416,
+        "uniquePct": 82
+      },
+      {
+        "url": "https://maintouch.com/integrations/slack-mcp",
+        "words": 399,
+        "uniquePct": 82
+      },
+      {
+        "url": "https://maintouch.com/integrations/posthog",
+        "words": 338,
+        "uniquePct": 83
+      },
+      {
+        "url": "https://maintouch.com/integrations/confluence",
+        "words": 407,
+        "uniquePct": 83
+      },
+      {
+        "url": "https://maintouch.com/integrations/google-drive",
+        "words": 430,
+        "uniquePct": 83
+      },
+      {
+        "url": "https://maintouch.com/integrations/vercel",
+        "words": 380,
+        "uniquePct": 84
+      },
+      {
+        "url": "https://maintouch.com/integrations/posthog-mcp",
+        "words": 421,
+        "uniquePct": 84
+      },
+      {
+        "url": "https://maintouch.com/integrations/ghost",
+        "words": 366,
+        "uniquePct": 84
+      },
+      {
+        "url": "https://maintouch.com/integrations/circleback-ai",
+        "words": 315,
+        "uniquePct": 84
+      },
+      {
+        "url": "https://maintouch.com/integrations/ga4",
+        "words": 387,
+        "uniquePct": 85
+      },
+      {
+        "url": "https://maintouch.com/integrations/gsc",
+        "words": 440,
+        "uniquePct": 86
+      },
+      {
+        "url": "https://maintouch.com/integrations/cloudflare",
+        "words": 393,
+        "uniquePct": 86
+      },
+      {
+        "url": "https://maintouch.com/integrations/webflow",
+        "words": 415,
+        "uniquePct": 86
+      },
+      {
+        "url": "https://maintouch.com/integrations/sanity",
+        "words": 370,
+        "uniquePct": 86
+      },
+      {
+        "url": "https://maintouch.com/integrations/wordpress",
+        "words": 391,
+        "uniquePct": 86
+      },
+      {
+        "url": "https://maintouch.com/integrations/jira",
+        "words": 385,
+        "uniquePct": 86
+      },
+      {
+        "url": "https://maintouch.com/integrations/email",
+        "words": 365,
+        "uniquePct": 86
+      },
+      {
+        "url": "https://maintouch.com/integrations/email-receiving",
+        "words": 340,
+        "uniquePct": 86
+      },
+      {
+        "url": "https://maintouch.com/integrations/strapi",
+        "words": 413,
+        "uniquePct": 87
+      },
+      {
+        "url": "https://maintouch.com/integrations/framer-api",
+        "words": 381,
+        "uniquePct": 88
+      },
+      {
+        "url": "https://maintouch.com/integrations/google-ads",
+        "words": 478,
+        "uniquePct": 89
+      },
+      {
+        "url": "https://maintouch.com/integrations/trello",
+        "words": 367,
+        "uniquePct": 89
+      },
+      {
+        "url": "https://maintouch.com/integrations/custom",
+        "words": 385,
+        "uniquePct": 90
+      },
+      {
+        "url": "https://maintouch.com/integrations/hacker-news",
+        "words": 383,
+        "uniquePct": 90
+      },
+      {
+        "url": "https://maintouch.com/integrations/server-logs",
+        "words": 434,
+        "uniquePct": 91
+      },
+      {
+        "url": "https://maintouch.com/integrations/slack",
+        "words": 462,
+        "uniquePct": 91
+      },
+      {
+        "url": "https://maintouch.com/integrations/linear",
+        "words": 384,
+        "uniquePct": 92
+      },
+      {
+        "url": "https://maintouch.com/integrations/mcp-server",
+        "words": 329,
+        "uniquePct": 99
+      }
+    ]
+  },
+  "twins": [
+    {
+      "page": "https://maintouch.com",
+      "twin": "/index.md",
+      "status": 200,
+      "markdown": true
+    },
+    {
+      "page": "https://maintouch.com/integrations/gsc",
+      "twin": "/integrations/gsc.md",
+      "status": 404,
+      "markdown": false
+    },
+    {
+      "page": "https://maintouch.com/integrations/ga4",
+      "twin": "/integrations/ga4.md",
+      "status": 404,
+      "markdown": false
+    },
+    {
+      "page": "https://maintouch.com/integrations/google-ads",
+      "twin": "/integrations/google-ads.md",
+      "status": 404,
+      "markdown": false
+    },
+    {
+      "page": "https://maintouch.com/integrations/posthog",
+      "twin": "/integrations/posthog.md",
+      "status": 404,
+      "markdown": false
+    },
+    {
+      "page": "https://maintouch.com/integrations/cloudflare",
+      "twin": "/integrations/cloudflare.md",
+      "status": 404,
+      "markdown": false
+    }
+  ]
+}

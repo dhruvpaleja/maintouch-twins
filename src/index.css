@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Switzer"; src: url("./fonts/sw400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Switzer"; src: url("./fonts/sw500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Switzer"; src: url("./fonts/sw600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Switzer"; src: url("./fonts/sw700.woff2") format("woff2"); font-weight: 700 800; font-display: swap; }
+@font-face { font-family: "ISerif"; src: url("./fonts/iserif-it.ttf") format("truetype"); font-style: italic; font-weight: 400; font-display: swap; }
+@font-face { font-family: "JBMono"; src: url("./fonts/jb400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "JBMono"; src: url("./fonts/jb500.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+
+@theme {
+  --font-sans: "Switzer", system-ui, Arial, sans-serif;
+  --font-serif: "ISerif", Georgia, serif;
+  --font-mono: "JBMono", ui-monospace, monospace;
+  --color-ink: #0a0a0a;
+  --color-ink2: #3b3a37;
+  --color-paper: #f6f6f6;
+  --color-paper2: #efeeec;
+  --color-card: #ffffff;
+  --color-line: #e2e1de;
+  --color-gray: #737373;
+  --color-orange: #ff6500;
+  --color-orange2: #e65a00;
+  --color-peach: #fff1e8;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-sans); overflow-x: hidden; }
+::selection { background: #ff650033; }
+
+.kin { font-weight: 700; letter-spacing: -0.05em; line-height: 0.94; }
+.ser { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.02em; }
+.mono { font-family: var(--font-mono); letter-spacing: 0; font-variant-ligatures: none; font-feature-settings: "calt" 0, "liga" 0; }
+.grid-bg { background-image: linear-gradient(#0a0a0a0d 1px, transparent 1px), linear-gradient(90deg, #0a0a0a0d 1px, transparent 1px); background-size: 48px 48px; }
+.pix { background-image: radial-gradient(#ff650030 1.2px, transparent 1.3px); background-size: 10px 10px; }
+
+.btn { display: inline-flex; align-items: center; gap: .5rem; border-radius: 2px; padding: .8rem 1.15rem; font-weight: 600; font-size: 15px; transition: transform .2s, background .2s, color .2s; }
+.btn:hover { transform: translateY(-1px); }
+
+@keyframes marq { to { transform: translateX(-50%); } }
+.marq { animation: marq 80s linear infinite; }
+.marq:hover { animation-play-state: paused; }
+@keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
+.caret { animation: blink 1s steps(1) infinite; }
+
+.xr .s { color: #0a0a0a3d; }
+.xr .u { color: #0a0a0a; background: #ff650024; box-shadow: inset 0 -2px 0 #ff6500; }
+
+.scroll-thin { scrollbar-width: thin; scrollbar-color: #0a0a0a33 transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marq, .caret { animation: none; }
+}
